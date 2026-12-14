@@ -230,15 +230,22 @@ So we moved all angles into one file, `dr_simi_config.py`, and wrote `calibrate.
 - The screen window was changed from a flush cut of the whole glass to a window the size of the **active area** (109 × 65.8 mm, offset 2 mm up because the bottom bezel is wider), with the glass behind the panel and held by Z-shaped clips (8 mm step).
 - Refill holes became 13.5 × 18.5 mm rectangles and the tube grew to 135 mm, so a tube can be **pulled out through the top** to refill.
 
-![Fitting the gates and tubes into the cardboard box](media/assembly.jpg)
+| Gluing the cardboard box together | Fitting the gates and tubes into the box |
+|---|---|
+| ![Hot-gluing the laser-cut cardboard panels, with the divider, shelves, window and screen cutouts visible](media/box_assembly.jpg) | ![Fitting the gates and tubes into the cardboard box](media/assembly.jpg) |
 
 ### 3.7 Pills jamming
 Tic Tacs sometimes stood upright in the pocket or a second pill got caught, stalling the disc. We found:
 - Pills mostly **stood up during loading**, falling 12 cm into an empty tube. Loading the tube tilted fixed most of it.
 - The tube (13.5 × 8.5 mm) was too loose for a 12 × 7 mm mint, leaving room to tumble.
+- **Two vertical pills** side by side in the pocket also jammed the dispenser.
+
+<img src="media/pill_jam.jpg" alt="Gate with the tube removed: two pink Tic Tacs standing upright side by side in the pocket" width="400">
 
 ### 3.8 Trying a pill that cannot flip (did not work)
 Our first idea was to change the pill instead of the gate. A 13.0 × 7.8 × 5.2 mm block with 0.4 mm chamfers needs 13.72 mm of room to stand up and 8.96 mm to roll onto its edge. The tube only has 13.5 and 8.5 mm, so in theory a block that goes in flat cannot turn over, like coins in a coin tube. We made 3D-printed (`plate_test_pills_36.3mf`) and laser-cut versions (5 mm acrylic, with a three-size kerf test sheet).
+
+<img src="media/acrylic_pills.jpg" alt="Laser-cut acrylic block pills next to a yellow printed tube" width="400">
 
 **Result:** the block pills did not solve the jam. They still got stuck, so we dropped them and went back to fixing the gate itself.
 
