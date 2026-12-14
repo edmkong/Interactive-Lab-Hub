@@ -170,8 +170,18 @@ Each service has a `--sim` mode (no hardware), so the whole system can run on a 
 
 ## 3. Design process
 
-**TODO (team): early sketches / storyboard.** Add photos of the first concept sketches and the storyboard
-(who uses Dr. Simi, when, and what they see and hear) to `media/` and link them here.
+### Storyboards
+We designed Dr. Simi around two people: Bob, an elderly patient who takes several medications, and Alice, the relative who takes care of him.
+
+**Setting up Dr. Simi.** Alice is Bob's primary caretaker and helps him with his medication, but she can't be around all the time, so she needs a device to help her. She sets up face recognition for Bob, sets a schedule (how many pills, on which days, and at what time), and loads the pills to match.
+
+![Setup storyboard, six panels: Alice takes care of Bob, buys Dr. Simi, sets up his face recognition, sets the medication schedule, and adds the pills; Bob is set to receive his medication at 5 PM](media/storyboard2.jpg)
+
+**A typical day for Bob.** Bob no longer has to remember which pills to take or when. He hears the alarm, verifies his face, and presses a button to receive his medication.
+
+![Daily use storyboard, six panels: Bob is confused about his medication, Dr. Simi rings at 5 PM, he does the face recognition and presses the button, the pills are dispensed, and he receives his medication](media/storyboard1.jpg)
+
+### CAD model
 
 | CAD: printed parts | CAD: box cutaway |
 |---|---|
