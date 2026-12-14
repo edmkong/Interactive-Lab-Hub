@@ -273,10 +273,18 @@ What made the demo work was a mechanical change plus a software one:
 | `SHAKE_WAIT` | 0.12 s | Time per half-wiggle |
 | `LOAD_HOLD` / `DROP_HOLD` | 0.6 s / 1.2 s | Pause so the pill can fall in / out |
 
+After all the fitting problems and jams, we finally managed to get it to work: the pills drop from the tube, through the gate and the funnel, and land in the tray.
+
+[![Pink Tic Tacs in the blue tray after dropping through the gate and funnel](media/first_success_thumb.jpg)](media/first_success.mp4)
+
+*Our first successful dispense, with one gate in the box (click to play).*
+
 ### User testing, Dec 7
-**TODO (team):** 3–5 sentences from the demo session: what classmates did without help, where they got stuck,
-what they said, and what we changed afterwards. Videos: [user testing](media/demo_user_testing.mp4),
-[touchscreen](media/demo_touchscreen.mp4).
+- **Face verification was confusing.** Only our team was enrolled in Dr. Simi, so classmates couldn't fully use it unless one of us was present. They were left wondering what the machine was for.
+- **Classmates expected to customize it.** They asked many questions about how to change the pill frequency and amount, thinking the machine was fully customizable at the demo.
+- **The touchscreen was a good addition.** Many classmates commented that it added a nice UI to the physical device.
+
+Videos: [user testing](media/demo_user_testing.mp4), [touchscreen](media/demo_touchscreen.mp4).
 
 ### 3.10 Software and electronics on the brain Pi
 - **Face recognition tuned to the demo camera.** Enrolling each person on the camera and angle used at the demo gave verification scores of 0.74–0.94 in about 0.1 s (a match needs 0.40). The same person enrolled on a different camera scored 0.52.
@@ -294,6 +302,8 @@ what they said, and what we changed afterwards. Videos: [user testing](media/dem
 - The two Pis find each other by IP address on the network. On a new network the hands Pi's broker address has to be updated.
 
 ### 3.12 What we would do next
+- A guest mode, or a way to enroll a face from the touchscreen, so anyone can try Dr. Simi without our team present.
+- A screen for changing the schedule and pill amounts, so a caretaker can set them on the device, as in our storyboard.
 - Round tablets with a round tube and pocket, which is the most common real pill shape.
 - A pill-drop sensor (break-beam or the APDS-9960) to confirm each dose and retry on a jam.
 - A separate 5 V supply for the servos.
